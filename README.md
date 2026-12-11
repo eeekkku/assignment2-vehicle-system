@@ -15,7 +15,7 @@ Subclasses:
 
 Car has doors and fuel type;
 Motorcycle has a field for a sidecar;
-TRuck has capacity and number of axles;
+Truck has capacity and number of axles;
 Bicycle has a field for gears;
 Electric scooter has battery capacity and maximum speed.
 
@@ -29,12 +29,11 @@ Each subclass overrides startEngine() and stopEngine() to show its own messages.
 
 # screenshots
 
-They are in the "docs".
+Screenshots are in "docs".
 
 # reflection
 
 Inheritance made it easier to write the code because all vehicles share the same basic fields and methods.
 Overriding startEngine() and stopEngine() lets each vehicle type show its own messages.
-Using protected fields helped subclasses access data without making everything public, 
-but sometimes it was tricky to decide which access level to use.
+Using protected fields helped subclasses access data without making everything public however it was tricky to decide which access level to use.
 
